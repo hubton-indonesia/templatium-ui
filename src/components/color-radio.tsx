@@ -13,7 +13,7 @@ export interface ColorRadioProps {
 }
 
 export function ColorRadio({ children, className }: ColorRadioProps) {
-	return <div className={cn("flex gap-2 lg:gap-3", className)}>{children}</div>;
+	return <div className={cn("flex flex-wrap gap-2 lg:gap-3", className)}>{children}</div>;
 }
 
 export function ColorRadioItem({

@@ -70,7 +70,7 @@ export function VariantSelector({
 										key={val}
 										type="button"
 										className={cn(
-											"cursor-pointer flex h-9 lg:h-14 w-9 lg:w-14 items-center justify-center border font-medium text-sm transition-colors",
+											"cursor-pointer flex w-max h-max items-center justify-center border font-medium text-sm transition-colors px-3 py-2",
 											selected[name] === val
 												? "border-brand-dark bg-brand-dark text-white"
 												: "text-brand-dark hover:border-brand-dark",
